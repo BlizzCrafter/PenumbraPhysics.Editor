@@ -5,6 +5,11 @@ namespace PenumbraPhysics.Editor.Controls.Basic.ColorTrackBar
 {
     public class ColorTrackBar : TrackBar
     {
+        public TrackBar _TrackBar
+        {
+            get { return this; }
+        }
+
         public ColorTrackBar() : base()
         {
             this.Value = 0;
